@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using static System.Net.Mime.MediaTypeNames;
 
 namespace ParallelImageResizing
-{
+{//
     class Program
     {
         static void Main(string[] args)
